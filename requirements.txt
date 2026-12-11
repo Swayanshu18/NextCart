@@ -1,0 +1,17 @@
+# PyTorch: install the build that matches your GPU first, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+# or the CPU build: pip install torch
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+lightgbm
+faiss-cpu
+sentence-transformers
+matplotlib
+fastapi
+uvicorn
+streamlit
+plotly
+pytest
